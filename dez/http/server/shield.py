@@ -6,8 +6,8 @@ ALLOWED = {
 	"user-agent": ["facebookexternalhit"]
 }
 SKETCH_BITS = ["..", "/.", ".sh", ".vm", ".cfc", ".dll", ".aspx", ".alfa", ".action", "deadaed", "Smuggle:",
-	"/aws", "/sdk", "/ajax", "/resolve", "/query", "/dns-query", "/live_env", "/global-protect", "/testing-put",
-	"php", "boaform", "goform", "cgi", "GponForm", "elfinder", "ckeditor", "EmpireCMS", "utodiscover", "Callmonitor",
+	"php", "boaform", "goform", "GponForm", "elfinder", "ckeditor", "EmpireCMS", "utodiscover", "Callmonitor",
+	"/cgi", "/aws", "/sdk", "/ajax", "/resolve", "/query", "/dns-query", "/live_env", "/global-protect", "/testing-put",
 	"/dana-na/", "/laravel/", "/redmine/", "/webtools/", "/agent/", "/ALFA_DATA/", "/geoserver/", "/saml", "SAML",
 	"/v1/", "/cf_scripts/", "/onvif/", "/seeyon/", "/stalker_portal/", "/remote/", "/service/", "//recordings/", "/sso",
 	"/owa/", "/totp/", "/vpnsvc/", "/pfblockerng/", "/ztp/", "/owncloud/", "/luci/", "/filemanager/", "/PasswordVault",
