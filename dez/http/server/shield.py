@@ -8,6 +8,7 @@ ALLOWED = {
 SKETCH_BITS = ["..", "/.", ".sh", ".vm", ".cfc", ".dll", ".aspx", ".alfa", ".action", "deadaed", "Smuggle:",
 	"php", "boaform", "goform", "GponForm", "elfinder", "ckeditor", "EmpireCMS", "utodiscover", "Callmonitor",
 	"/cgi", "/aws", "/sdk", "/ajax", "/resolve", "/query", "/dns-query", "/live_env", "/global-protect", "/testing-put",
+	"/flupl/", "/npm-pwg/", "/mics/api/", "CCCclientRequest",
 	"/dana-na/", "/laravel/", "/redmine/", "/webtools/", "/agent/", "/ALFA_DATA/", "/geoserver/", "/saml", "SAML",
 	"/v1/", "/cf_scripts/", "/onvif/", "/seeyon/", "/stalker_portal/", "/remote/", "/service/", "//recordings/", "/sso",
 	"/owa/", "/totp/", "/vpnsvc/", "/pfblockerng/", "/ztp/", "/owncloud/", "/luci/", "/filemanager/", "/PasswordVault",
