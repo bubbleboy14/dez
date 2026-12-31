@@ -5,7 +5,7 @@ BANNED_PRE = ["/", "~"]
 ALLOWED = {
 	"user-agent": ["facebookexternalhit"]
 }
-SKETCH_BITS = ["..", "/.", ".sh", ".vm", ".cfc", ".dll", ".aspx", ".alfa", ".action", "deadaed", "Smuggle:",
+SKETCH_BITS = ["..", "/.", ".sh", ".vm", ".cgi", ".cfc", ".dll", ".aspx", ".alfa", ".action", "deadaed", "Smuggle:",
 	"php", "boaform", "goform", "GponForm", "elfinder", "ckeditor", "EmpireCMS", "utodiscover", "Callmonitor",
 	"CCCclientRequest", "SAML", "/saml", "/cgi", "/aws", "/sdk", "/sso", "/ajax", "/resolve", "/query", "/dns-query",
 	"/live_env", "/global-protect", "/testing-put", "/PasswordVault", "/api.json", "/web_shell_cmd.gch",
