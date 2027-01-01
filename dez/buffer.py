@@ -185,12 +185,13 @@ class B64ReadBuffer(ReadBuffer):
 
     def __add__(self, add_data):
         ''' Add the passed-in base64-encoded string to the pre-buffer '''
-        s = add_data.find(' ')
-        if s != -1:
-            self.data += b64decode(self.raw_data+add_data[:s])
-            add_data = add_data[s+1:]
-            self.raw_data = b''
-        self.raw_data += add_data
+        if isinstance(add_data, str):
+            add_data = add_data.encode('ascii')
+        raw = self.raw_data + add_data
+        parts = raw.split()
+        # The final value may span calls. Only whitespace completes it.
+        self.raw_data = parts.pop() if parts and not raw[-1:].isspace() else b''
+        self.data += b''.join(b64decode(part) for part in parts)
         return self
 
 class B64WriteBuffer(WriteBuffer):
